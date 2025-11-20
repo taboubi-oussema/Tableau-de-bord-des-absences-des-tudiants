@@ -1,0 +1,22 @@
+{
+  "name": "student-absence-dashboard",
+  "version": "1.0.0",
+  "description": "Student Absence Monitoring Dashboard - Full Stack Application",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../front && npm install",
+    "start-backend": "cd backend && npm start",
+    "start-frontend": "cd front && npm start",
+    "dev-backend": "cd backend && npm run dev",
+    "setup": "npm run install-all"
+  },
+  "keywords": [
+    "student",
+    "absence",
+    "dashboard",
+    "school",
+    "monitoring"
+  ],
+  "author": "",
+  "license": "ISC"
+}
+
